@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env*/
+venv*/
+.env
+.venv
+.vscode/
+
+# Project specific
+_no_way/
+.gemini/
